@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet --version)",
+      "Bash(dotnet --list-sdks)",
+      "Bash(dotnet new:*)",
+      "Bash(mkdir -p src/OLX.Core src/OLX.Data src/OLX.Parser src/OLX.Web)",
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet add:*)",
+      "Bash(mkdir -p C:/Projects/ai-claude/olx/src/OLX.Core/Entities C:/Projects/ai-claude/olx/src/OLX.Core/Interfaces C:/Projects/ai-claude/olx/src/OLX.Core/DTOs C:/Projects/ai-claude/olx/src/OLX.Core/Enums C:/Projects/ai-claude/olx/src/OLX.Core/Settings)",
+      "Bash(mkdir -p C:/Projects/ai-claude/olx/src/OLX.Data/Context C:/Projects/ai-claude/olx/src/OLX.Data/Configurations C:/Projects/ai-claude/olx/src/OLX.Data/Repositories C:/Projects/ai-claude/olx/src/OLX.Data/Extensions)",
+      "Bash(mkdir -p C:/Projects/ai-claude/olx/src/OLX.Parser/Services C:/Projects/ai-claude/olx/src/OLX.Parser/BackgroundServices C:/Projects/ai-claude/olx/src/OLX.Parser/Http C:/Projects/ai-claude/olx/src/OLX.Parser/Extensions)",
+      "Bash(mkdir -p C:/Projects/ai-claude/olx/src/OLX.Web/Controllers C:/Projects/ai-claude/olx/src/OLX.Web/ViewModels C:/Projects/ai-claude/olx/src/OLX.Web/Services)",
+      "Bash(mkdir -p C:/Projects/ai-claude/olx/src/OLX.Mcp)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Skill(update-config)",
+      "Bash(node -e ':*)",
+      "Bash(claude mcp:*)",
+      "WebFetch(domain:www.olx.ua)",
+      "Bash(dotnet build:*)"
+    ]
+  }
+}

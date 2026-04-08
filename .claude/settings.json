@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Bash|Grep|Glob",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node C:/Projects/ai-claude/olx/.claude/hooks/block-secrets.js",
+            "statusMessage": "Checking for secret access..."
+          }
+        ]
+      }
+    ]
+  }
+}

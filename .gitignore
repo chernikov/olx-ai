@@ -1,0 +1,37 @@
+# Secrets
+.env
+*.json.bak
+google-service-account.json
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+*.ncrunchproject
+*.ncrunchsolution
+
+# Node
+node_modules/
+npm-debug.log*
+
+# EF migrations (keep them)
+# src/**/Migrations/ — do NOT ignore
+
+# Scraper output / logs
+logs/
+output/
+src/OLX.Parser/listings_output.json
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

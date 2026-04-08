@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OLX.Core/OLX.Core.csproj" />
+    <Project Path="src/OLX.Data/OLX.Data.csproj" />
+    <Project Path="src/OLX.McpServer/OLX.McpServer.csproj" />
+    <Project Path="src/OLX.Parser/OLX.Parser.csproj" />
+    <Project Path="src/OLX.Runner/OLX.Runner.csproj" />
+    <Project Path="src/OLX.Web/OLX.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OLX.Parser.Tests/OLX.Parser.Tests.csproj" />
+  </Folder>
+</Solution>
